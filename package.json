@@ -1,0 +1,11 @@
+{
+  "name": "stocklens-solana",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "StockLens Solana — Tokenized-Stock Premium Radar. Live premium/discount of xStocks on Solana vs US reference price, CoinGecko Onchain data, StockLens risk floors.",
+  "scripts": {
+    "snapshot": "node scripts/make-snapshot.mjs",
+    "dev": "node scripts/dev-server.mjs"
+  }
+}
