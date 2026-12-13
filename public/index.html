@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockLens Solana — Tokenized-Stock Premium Radar</title>
+<meta name="description" content="Live premium/discount radar for tokenized stocks on Solana vs their US reference price, with liquidity floors and stale-reference risk flags. Onchain data by CoinGecko.">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='none' stroke='%2314f195' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%2314f195'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"></div>
+    <div>
+      <h1>StockLens <span>Solana</span></h1>
+      <p class="tag">Tokenized-Stock Premium Radar</p>
+    </div>
+  </div>
+  <div class="meta">
+    <div id="mode" class="mode">loading…</div>
+    <div id="updated" class="updated"></div>
+    <button id="refresh" type="button">↻ Refresh</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>Tokenized stocks trade 24/7 on Solana. The real market doesn't.</h2>
+    <p>That gap is where traders get hurt. StockLens Solana measures the live premium or discount of
+    Backed <strong>xStocks</strong> on Solana against the underlying US reference price — then applies
+    StockLens risk floors so a big gap on thin liquidity reads as a <em>trap</em>, not an opportunity.</p>
+    <div class="formula">gap = (DEX price − reference) ÷ reference &nbsp;·&nbsp; floors: reserve ≥ $50k, 24h volume ≥ $25k</div>
+  </section>
+
+  <section id="brief" class="brief" aria-live="polite"></section>
+
+  <section class="tablewrap">
+    <table id="radar">
+      <thead><tr>
+        <th>Token</th><th class="num">DEX price</th><th class="num">Reference</th>
+        <th class="num sorted" id="th-gap" title="Sort by gap">Gap % ⇅</th>
+        <th class="num">Reserve</th><th class="num">24h volume</th>
+        <th class="num">GT score</th><th>Verdict</th><th>Risk flags</th>
+      </tr></thead>
+      <tbody id="rows"><tr><td colspan="9" class="loading">Fetching live Solana onchain data…</td></tr></tbody>
+    </table>
+    <p class="hint">Click a row for detail. Reference = Yahoo Finance regular-market price of the underlying US listing, timestamped per row — when the US market is closed the reference is stale by design and flagged.</p>
+  </section>
+
+  <section id="detail" class="detail" hidden></section>
+
+  <section class="how">
+    <h3>How it works</h3>
+    <div class="cards">
+      <div class="card"><h4>CoinGecko data at work</h4><p>Solana onchain token prices, pool reserves, volume, GT Score and mint/freeze authority come from the CoinGecko Onchain API (<code>/onchain/networks/solana/tokens/multi</code> + <code>/info</code>), batched and cached server-side. Keyless GeckoTerminal fallback + labelled snapshot keep the page alive under rate limits.</p></div>
+      <div class="card"><h4>Solana integration</h4><p>The universe is real Solana mainnet mints (Backed xStocks, Token-2022). Prices are read from live Solana DEX pools via CoinGecko's onchain endpoints; every row links its mint for verification.</p></div>
+      <div class="card"><h4>Risk handled</h4><p>StockLens floors from the Base original: thin-liquidity, quiet-volume, untradeable-gap, stale-reference, live mint/freeze authority and low GT Score flags. Numbers right first; paper-trading research only.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p id="attribution">Onchain data by <a href="https://www.coingecko.com" rel="noopener">CoinGecko</a> / GeckoTerminal. Reference prices by Yahoo Finance.</p>
+  <p>Built for the CoinGecko Long Tail Hackathon (Superteam Earn), Trading &amp; Financial Markets track. Not financial advice.</p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>
