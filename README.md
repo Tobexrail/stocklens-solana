@@ -13,6 +13,9 @@ reference price, with alerts."*
 
 > Paper-trading research tool. Not financial advice. Every figure is sourced and timestamped.
 
+- **Repo:** https://github.com/Tobexrail/stocklens-solana
+- **Live app:** deploying to Netlify (URL added here once live)
+
 ## What it does
 
 - **Ranked premium/discount table** for 11 xStocks (AAPLx, TSLAx, NVDAx, MSFTx, GOOGLx, AMZNx,
