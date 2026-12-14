@@ -42,9 +42,9 @@ function renderRows() {
       <td class="num ${gapCls}">${gap}</td>
       <td class="num">${fmtBig(r.reserveUsd)}</td>
       <td class="num">${fmtBig(r.volume24hUsd)}</td>
-      <td class="num">${r.gtScore ?? "—"}</td>
+      <td class="num">${r.gtScore == null ? "—" : r.gtScore.toFixed(1)}</td>
       <td><span class="verdict v-${r.verdict}">${VERDICT_LABEL[r.verdict] ?? r.verdict}</span></td>
-      <td>${r.flags.length ? r.flags.map((f) => `<span class="chip ${FLAG_LABEL[f]?.[1] ?? ""}">${FLAG_LABEL[f]?.[0] ?? f}</span>`).join("") : '<span class="chip">clean</span>'}</td>
+      <td class="flags">${r.flags.length ? r.flags.map((f) => `<span class="chip ${FLAG_LABEL[f]?.[1] ?? ""}">${FLAG_LABEL[f]?.[0] ?? f}</span>`).join("") : '<span class="chip">clean</span>'}</td>
     </tr>`;
   }).join("");
   document.querySelectorAll("#rows tr").forEach((tr) =>
@@ -63,7 +63,7 @@ function renderDetail(r) {
       <div class="kv"><small>Reference (${r.reference?.source ?? "—"})</small><b>${fmtUsd(r.reference?.price)}</b><small>${r.reference?.time ?? ""} ${r.reference?.exchange ?? ""}</small></div>
       <div class="kv"><small>Premium / discount</small><b>${r.gapPct === null ? "—" : (r.gapPct >= 0 ? "+" : "") + r.gapPct.toFixed(3) + "%"}</b></div>
       <div class="kv"><small>Pool reserve / 24h volume</small><b>${fmtBig(r.reserveUsd)} / ${fmtBig(r.volume24hUsd)}</b><small>floors $50k / $25k</small></div>
-      <div class="kv"><small>GT Score · holders</small><b>${r.gtScore ?? "—"} · ${r.holders?.toLocaleString() ?? "—"}</b></div>
+      <div class="kv"><small>GT Score · holders</small><b>${r.gtScore == null ? "—" : r.gtScore.toFixed(1)} · ${r.holders?.toLocaleString() ?? "—"}</b></div>
       <div class="kv"><small>Mint / freeze authority</small><b>${r.mintAuthority ? "live" : "none"} / ${r.freezeAuthority ? "live" : "none"}</b></div>
       <div class="kv"><small>24h DEX change · FDV</small><b>${r.priceChange24hPct === null ? "—" : r.priceChange24hPct.toFixed(2) + "%"} · ${fmtBig(r.fdvUsd)}</b></div>
       <div class="kv"><small>Solana mint</small><span class="mint">${r.mint}</span>
