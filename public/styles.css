@@ -49,3 +49,4 @@ tbody tr{cursor:pointer}tbody tr:hover{background:var(--panel2)}
 .card h4{margin:0 0 6px;color:var(--green)}.card p{margin:0;color:var(--muted);font-size:14px}
 footer{max-width:1180px;margin:0 auto;padding:18px 20px 34px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
 @media(max-width:640px){.hero h2{font-size:23px}.top{padding:14px 16px}}
+td.flags{white-space:normal;min-width:190px}
