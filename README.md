@@ -97,7 +97,11 @@ No dependencies, no build step. Node ≥ 18.
 
 ## Screenshots
 
-<!-- TODO Tue: 2–4 screenshots/GIF (ranked table, trap detail, brief) in docs/ -->
+![StockLens Solana radar — ranked premium/discount table with risk flags](docs/screenshot-radar.png)
+
+![Radar brief — tradeable gaps and stale-reference warning, every figure sourced](docs/screenshot-brief.png)
+
+![Ranked table — DEX price, reference, gap %, reserve, volume, GT Score, verdict](docs/screenshot-table.png)
 
 ## Data integrity
 
