@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:01:09.940Z",
+  "generatedAt": "2026-12-14T13:34:23.267Z",
   "mode": "snapshot-fallback",
   "dexSource": "GeckoTerminal public API (CoinGecko onchain, keyless fallback) — /networks/solana/tokens/multi",
   "referenceSource": "Yahoo Finance regular-market price (underlying US listing)",
@@ -10,34 +10,33 @@
   },
   "rows": [
     {
-      "symbol": "MSTRx",
-      "name": "Strategy xStock",
-      "underlying": "Strategy (MicroStrategy)",
-      "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
-      "coingeckoCoinId": "microstrategy-xstock",
-      "imageUrl": "https://coin-images.coingecko.com/coins/images/55631/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528",
-      "dexPrice": 62.6388531241,
-      "reserveUsd": 856665.7853329991,
-      "volume24hUsd": 157027.178910674,
-      "fdvUsd": 55815912.0447792,
+      "symbol": "TSLAx",
+      "name": "Tesla xStock",
+      "underlying": "Tesla, Inc.",
+      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "coingeckoCoinId": "tesla-xstock",
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png?1746863299",
+      "dexPrice": 354.7735295774,
+      "reserveUsd": 1991475.450121384,
+      "volume24hUsd": 723089.492394203,
+      "fdvUsd": 81467558.0090114,
       "priceChange24hPct": null,
       "reference": {
-        "price": 60.16,
-        "time": "2026-12-11T21:00:02.000Z",
+        "price": 349.17,
+        "time": "2026-12-11T21:00:01.000Z",
         "exchange": "NasdaqGS",
         "source": "Yahoo Finance regular-market price"
       },
-      "referenceAgeHours": 49,
-      "gapPct": 4.12,
-      "gtScore": 69.45454545454545,
-      "holders": 16716,
+      "referenceAgeHours": 64.6,
+      "gapPct": 1.605,
+      "gtScore": 76.1038961038961,
+      "holders": 71671,
       "mintAuthority": "yes",
       "freezeAuthority": "yes",
       "flags": [
         "stale-reference",
         "mint-authority-live",
-        "freeze-authority-live",
-        "low-gt-score"
+        "freeze-authority-live"
       ],
       "tradeable": true,
       "verdict": "tradeable-gap"
@@ -49,10 +48,10 @@
       "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
       "coingeckoCoinId": "sp500-xstock",
       "imageUrl": "https://coin-images.coingecko.com/coins/images/66695/large/Ticker_SPX__Company_Name_SP500__size_200x200_2x.png?1750266819",
-      "dexPrice": 717.1473198736,
-      "reserveUsd": 2658036.9211602416,
-      "volume24hUsd": 810830.827576214,
-      "fdvUsd": 68294121.3149388,
+      "dexPrice": 710.749510676,
+      "reserveUsd": 2608651.151670576,
+      "volume24hUsd": 1239895.54381893,
+      "fdvUsd": 67684852.9336462,
       "priceChange24hPct": null,
       "reference": {
         "price": 705.29,
@@ -60,69 +59,8 @@
         "exchange": "NYSEArca",
         "source": "Yahoo Finance regular-market price"
       },
-      "referenceAgeHours": 49,
-      "gapPct": 1.681,
-      "gtScore": null,
-      "holders": null,
-      "mintAuthority": null,
-      "freezeAuthority": null,
-      "flags": [
-        "stale-reference"
-      ],
-      "tradeable": true,
-      "verdict": "tradeable-gap"
-    },
-    {
-      "symbol": "MSFTx",
-      "name": "Microsoft xStock",
-      "underlying": "Microsoft Corp.",
-      "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
-      "coingeckoCoinId": "microsoft-xstock",
-      "imageUrl": "https://coin-images.coingecko.com/coins/images/55630/large/Ticker_MSFT__Company_Name_Microsoft_Inc.__size_200x200_2x.png?1746862508",
-      "dexPrice": 446.9288936315,
-      "reserveUsd": 656291.5216958956,
-      "volume24hUsd": 234437.359047186,
-      "fdvUsd": 46913321.7712726,
-      "priceChange24hPct": null,
-      "reference": {
-        "price": 439.91,
-        "time": "2026-12-11T21:00:01.000Z",
-        "exchange": "NasdaqGS",
-        "source": "Yahoo Finance regular-market price"
-      },
-      "referenceAgeHours": 49,
-      "gapPct": 1.596,
-      "gtScore": 65.2987012987013,
-      "holders": 45817,
-      "mintAuthority": null,
-      "freezeAuthority": null,
-      "flags": [
-        "stale-reference",
-        "low-gt-score"
-      ],
-      "tradeable": true,
-      "verdict": "tradeable-gap"
-    },
-    {
-      "symbol": "GOOGLx",
-      "name": "Alphabet xStock",
-      "underlying": "Alphabet Inc. (Class A)",
-      "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
-      "coingeckoCoinId": "alphabet-xstock",
-      "imageUrl": "https://coin-images.coingecko.com/coins/images/55610/large/Ticker_GOOG__Company_Name_Alphabet_Inc.__size_200x200_2x.png?1746858803",
-      "dexPrice": 272.6002406818,
-      "reserveUsd": 1303169.7023513713,
-      "volume24hUsd": 681953.49594796,
-      "fdvUsd": 43725617.9243784,
-      "priceChange24hPct": null,
-      "reference": {
-        "price": 268.85,
-        "time": "2026-12-11T21:00:00.000Z",
-        "exchange": "NasdaqGS",
-        "source": "Yahoo Finance regular-market price"
-      },
-      "referenceAgeHours": 49,
-      "gapPct": 1.395,
+      "referenceAgeHours": 64.6,
+      "gapPct": 0.774,
       "gtScore": null,
       "holders": null,
       "mintAuthority": null,
@@ -140,10 +78,10 @@
       "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
       "coingeckoCoinId": "apple-xstock",
       "imageUrl": "https://coin-images.coingecko.com/coins/images/55586/large/Ticker_AAPL__Company_Name_Apple_Inc.__size_200x200_2x.png?1746807196",
-      "dexPrice": 342.5648962434,
-      "reserveUsd": 464818.6179725387,
-      "volume24hUsd": 226794.848154362,
-      "fdvUsd": 52672823.6124232,
+      "dexPrice": 340.3940074889,
+      "reserveUsd": 466671.0285254589,
+      "volume24hUsd": 130001.802261118,
+      "fdvUsd": 52339027.1223117,
       "priceChange24hPct": null,
       "reference": {
         "price": 338.65,
@@ -151,17 +89,46 @@
         "exchange": "NasdaqGS",
         "source": "Yahoo Finance regular-market price"
       },
-      "referenceAgeHours": 49,
-      "gapPct": 1.156,
+      "referenceAgeHours": 64.6,
+      "gapPct": 0.515,
       "gtScore": 65.2987012987013,
-      "holders": 55002,
+      "holders": 54993,
       "mintAuthority": "yes",
       "freezeAuthority": "yes",
       "flags": [
         "stale-reference",
         "mint-authority-live",
-        "freeze-authority-live",
-        "low-gt-score"
+        "freeze-authority-live"
+      ],
+      "tradeable": true,
+      "verdict": "tradeable-gap"
+    },
+    {
+      "symbol": "GOOGLx",
+      "name": "Alphabet xStock",
+      "underlying": "Alphabet Inc. (Class A)",
+      "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+      "coingeckoCoinId": "alphabet-xstock",
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55610/large/Ticker_GOOG__Company_Name_Alphabet_Inc.__size_200x200_2x.png?1746858803",
+      "dexPrice": 270.205507175,
+      "reserveUsd": 1233648.289800279,
+      "volume24hUsd": 544046.719131356,
+      "fdvUsd": 43341488.2500511,
+      "priceChange24hPct": null,
+      "reference": {
+        "price": 268.85,
+        "time": "2026-12-11T21:00:00.000Z",
+        "exchange": "NasdaqGS",
+        "source": "Yahoo Finance regular-market price"
+      },
+      "referenceAgeHours": 64.6,
+      "gapPct": 0.504,
+      "gtScore": null,
+      "holders": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "flags": [
+        "stale-reference"
       ],
       "tradeable": true,
       "verdict": "tradeable-gap"
@@ -173,10 +140,10 @@
       "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
       "coingeckoCoinId": "amazon-xstock",
       "imageUrl": "https://coin-images.coingecko.com/coins/images/55590/large/Ticker_AMZN__Company_Name_Amazon.com_Inc.__size_200x200_2x.png?1746809003",
-      "dexPrice": 255.0392855185,
-      "reserveUsd": 514152.4202779621,
-      "volume24hUsd": 262962.695142797,
-      "fdvUsd": 43941662.3681077,
+      "dexPrice": 253.6104004883,
+      "reserveUsd": 523219.9368164947,
+      "volume24hUsd": 252375.075798866,
+      "fdvUsd": 43695474.158267,
       "priceChange24hPct": null,
       "reference": {
         "price": 252.39,
@@ -184,8 +151,8 @@
         "exchange": "NasdaqGS",
         "source": "Yahoo Finance regular-market price"
       },
-      "referenceAgeHours": 49,
-      "gapPct": 1.05,
+      "referenceAgeHours": 64.6,
+      "gapPct": 0.484,
       "gtScore": null,
       "holders": null,
       "mintAuthority": null,
@@ -194,69 +161,7 @@
         "stale-reference"
       ],
       "tradeable": true,
-      "verdict": "tradeable-gap"
-    },
-    {
-      "symbol": "TSLAx",
-      "name": "Tesla xStock",
-      "underlying": "Tesla, Inc.",
-      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-      "coingeckoCoinId": "tesla-xstock",
-      "imageUrl": "https://coin-images.coingecko.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png?1746863299",
-      "dexPrice": 352.7284024145,
-      "reserveUsd": 1990418.7448184006,
-      "volume24hUsd": 261077.983776567,
-      "fdvUsd": 80997930.4150067,
-      "priceChange24hPct": null,
-      "reference": {
-        "price": 349.17,
-        "time": "2026-12-11T21:00:01.000Z",
-        "exchange": "NasdaqGS",
-        "source": "Yahoo Finance regular-market price"
-      },
-      "referenceAgeHours": 49,
-      "gapPct": 1.019,
-      "gtScore": 73.61038961038962,
-      "holders": 71697,
-      "mintAuthority": "yes",
-      "freezeAuthority": "yes",
-      "flags": [
-        "stale-reference",
-        "mint-authority-live",
-        "freeze-authority-live"
-      ],
-      "tradeable": true,
-      "verdict": "tradeable-gap"
-    },
-    {
-      "symbol": "QQQx",
-      "name": "Nasdaq xStock",
-      "underlying": "Invesco QQQ Trust",
-      "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
-      "coingeckoCoinId": "nasdaq-xstock",
-      "imageUrl": "https://coin-images.coingecko.com/coins/images/66696/large/QQQx.png?1750266952",
-      "dexPrice": 645.8784803,
-      "reserveUsd": 1756620.9380703084,
-      "volume24hUsd": 140375.686130888,
-      "fdvUsd": 54485830.6275888,
-      "priceChange24hPct": null,
-      "reference": {
-        "price": 640.57,
-        "time": "2026-12-11T21:00:00.000Z",
-        "exchange": "NasdaqGM",
-        "source": "Yahoo Finance regular-market price"
-      },
-      "referenceAgeHours": 49,
-      "gapPct": 0.829,
-      "gtScore": null,
-      "holders": null,
-      "mintAuthority": null,
-      "freezeAuthority": null,
-      "flags": [
-        "stale-reference"
-      ],
-      "tradeable": true,
-      "verdict": "tradeable-gap"
+      "verdict": "fair"
     },
     {
       "symbol": "METAx",
@@ -265,10 +170,10 @@
       "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
       "coingeckoCoinId": "meta-xstock",
       "imageUrl": "https://coin-images.coingecko.com/coins/images/55628/large/Ticker_META__Company_Name_Meta_Platforms_Inc.__size_200x200_2x.png?1746862467",
-      "dexPrice": 692.1258181005,
-      "reserveUsd": 700148.1527527528,
-      "volume24hUsd": 89182.7365803399,
-      "fdvUsd": 50093348.7618548,
+      "dexPrice": 684.7631948886,
+      "reserveUsd": 719375.8122874101,
+      "volume24hUsd": 261334.621641941,
+      "fdvUsd": 49560470.9622341,
       "priceChange24hPct": null,
       "reference": {
         "price": 687.34,
@@ -276,8 +181,38 @@
         "exchange": "NasdaqGS",
         "source": "Yahoo Finance regular-market price"
       },
-      "referenceAgeHours": 49,
-      "gapPct": 0.696,
+      "referenceAgeHours": 64.6,
+      "gapPct": -0.375,
+      "gtScore": 69.45454545454545,
+      "holders": 43483,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "flags": [
+        "stale-reference"
+      ],
+      "tradeable": true,
+      "verdict": "fair"
+    },
+    {
+      "symbol": "MSFTx",
+      "name": "Microsoft xStock",
+      "underlying": "Microsoft Corp.",
+      "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+      "coingeckoCoinId": "microsoft-xstock",
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55630/large/Ticker_MSFT__Company_Name_Microsoft_Inc.__size_200x200_2x.png?1746862508",
+      "dexPrice": 441.4886170538,
+      "reserveUsd": 665356.3559681802,
+      "volume24hUsd": 171686.336755919,
+      "fdvUsd": 46342265.4166631,
+      "priceChange24hPct": null,
+      "reference": {
+        "price": 439.91,
+        "time": "2026-12-11T21:00:01.000Z",
+        "exchange": "NasdaqGS",
+        "source": "Yahoo Finance regular-market price"
+      },
+      "referenceAgeHours": 64.6,
+      "gapPct": 0.359,
       "gtScore": null,
       "holders": null,
       "mintAuthority": null,
@@ -286,7 +221,7 @@
         "stale-reference"
       ],
       "tradeable": true,
-      "verdict": "tradeable-gap"
+      "verdict": "fair"
     },
     {
       "symbol": "NVDAx",
@@ -295,10 +230,10 @@
       "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "coingeckoCoinId": "nvidia-xstock",
       "imageUrl": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
-      "dexPrice": 128.3536170027,
-      "reserveUsd": 4075757.8766601305,
-      "volume24hUsd": 2225765.59385896,
-      "fdvUsd": 83895724.4600365,
+      "dexPrice": 127.1591620207,
+      "reserveUsd": 3720360.701847352,
+      "volume24hUsd": 2969603.61354882,
+      "fdvUsd": 83114991.4593336,
       "priceChange24hPct": null,
       "reference": {
         "price": 127.53,
@@ -306,19 +241,77 @@
         "exchange": "NasdaqGS",
         "source": "Yahoo Finance regular-market price"
       },
-      "referenceAgeHours": 49,
-      "gapPct": 0.646,
-      "gtScore": 79.22077922077922,
-      "holders": 238630,
-      "mintAuthority": "yes",
-      "freezeAuthority": "yes",
+      "referenceAgeHours": 64.6,
+      "gapPct": -0.291,
+      "gtScore": null,
+      "holders": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
       "flags": [
-        "stale-reference",
-        "mint-authority-live",
-        "freeze-authority-live"
+        "stale-reference"
       ],
       "tradeable": true,
-      "verdict": "tradeable-gap"
+      "verdict": "fair"
+    },
+    {
+      "symbol": "MSTRx",
+      "name": "Strategy xStock",
+      "underlying": "Strategy (MicroStrategy)",
+      "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+      "coingeckoCoinId": "microstrategy-xstock",
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55631/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528",
+      "dexPrice": 60.2580187752,
+      "reserveUsd": 851602.1391270814,
+      "volume24hUsd": 223402.114575637,
+      "fdvUsd": 53694409.9496885,
+      "priceChange24hPct": null,
+      "reference": {
+        "price": 60.16,
+        "time": "2026-12-11T21:00:02.000Z",
+        "exchange": "NasdaqGS",
+        "source": "Yahoo Finance regular-market price"
+      },
+      "referenceAgeHours": 64.6,
+      "gapPct": 0.163,
+      "gtScore": null,
+      "holders": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "flags": [
+        "stale-reference"
+      ],
+      "tradeable": true,
+      "verdict": "fair"
+    },
+    {
+      "symbol": "QQQx",
+      "name": "Nasdaq xStock",
+      "underlying": "Invesco QQQ Trust",
+      "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+      "coingeckoCoinId": "nasdaq-xstock",
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/66696/large/QQQx.png?1750266952",
+      "dexPrice": 641.3958677771,
+      "reserveUsd": 1776046.0076376589,
+      "volume24hUsd": 444728.135211421,
+      "fdvUsd": 54107680.1856404,
+      "priceChange24hPct": null,
+      "reference": {
+        "price": 640.57,
+        "time": "2026-12-11T21:00:00.000Z",
+        "exchange": "NasdaqGM",
+        "source": "Yahoo Finance regular-market price"
+      },
+      "referenceAgeHours": 64.6,
+      "gapPct": 0.129,
+      "gtScore": null,
+      "holders": null,
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "flags": [
+        "stale-reference"
+      ],
+      "tradeable": true,
+      "verdict": "fair"
     },
     {
       "symbol": "GLDx",
@@ -327,10 +320,10 @@
       "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
       "coingeckoCoinId": "gold-xstock",
       "imageUrl": "https://coin-images.coingecko.com/coins/images/66699/large/Ticker_GLD__Company_Name_Gold__size_200x200_2x.png?1750267259",
-      "dexPrice": 342.2690741519,
-      "reserveUsd": 973126.8614102803,
-      "volume24hUsd": 921392.588309165,
-      "fdvUsd": 39793894.1017976,
+      "dexPrice": 340.8795779415,
+      "reserveUsd": 982796.1896674996,
+      "volume24hUsd": 1498816.62471596,
+      "fdvUsd": 39632341.3739511,
       "priceChange24hPct": null,
       "reference": {
         "price": 340.79,
@@ -338,8 +331,8 @@
         "exchange": "NYSEArca",
         "source": "Yahoo Finance regular-market price"
       },
-      "referenceAgeHours": 49,
-      "gapPct": 0.434,
+      "referenceAgeHours": 64.6,
+      "gapPct": 0.026,
       "gtScore": null,
       "holders": null,
       "mintAuthority": null,
@@ -352,37 +345,21 @@
     }
   ],
   "brief": {
-    "generatedAt": "2026-12-13T22:01:09.940Z",
-    "headline": "10 tradeable premium/discount gap(s) above 0.5% pass StockLens liquidity floors.",
-    "medianAbsGapPct": 1.05,
+    "generatedAt": "2026-12-14T13:34:23.267Z",
+    "headline": "4 tradeable premium/discount gap(s) above 0.5% pass StockLens liquidity floors.",
+    "medianAbsGapPct": 0.375,
     "tradeableGaps": [
-      "MSTRx +4.12% vs reference (DEX $62.64, ref $60.16, reserve $856,666, 24h vol $157,027)",
-      "SPYx +1.68% vs reference (DEX $717.15, ref $705.29, reserve $2,658,037, 24h vol $810,831)",
-      "MSFTx +1.60% vs reference (DEX $446.93, ref $439.91, reserve $656,292, 24h vol $234,437)",
-      "GOOGLx +1.40% vs reference (DEX $272.60, ref $268.85, reserve $1,303,170, 24h vol $681,953)",
-      "AAPLx +1.16% vs reference (DEX $342.56, ref $338.65, reserve $464,819, 24h vol $226,795)",
-      "AMZNx +1.05% vs reference (DEX $255.04, ref $252.39, reserve $514,152, 24h vol $262,963)",
-      "TSLAx +1.02% vs reference (DEX $352.73, ref $349.17, reserve $1,990,419, 24h vol $261,078)",
-      "QQQx +0.83% vs reference (DEX $645.88, ref $640.57, reserve $1,756,621, 24h vol $140,376)",
-      "METAx +0.70% vs reference (DEX $692.13, ref $687.34, reserve $700,148, 24h vol $89,183)",
-      "NVDAx +0.65% vs reference (DEX $128.35, ref $127.53, reserve $4,075,758, 24h vol $2,225,766)"
+      "TSLAx +1.60% vs reference (DEX $354.77, ref $349.17, reserve $1,991,475, 24h vol $723,089)",
+      "SPYx +0.77% vs reference (DEX $710.75, ref $705.29, reserve $2,608,651, 24h vol $1,239,896)",
+      "AAPLx +0.52% vs reference (DEX $340.39, ref $338.65, reserve $466,671, 24h vol $130,002)",
+      "GOOGLx +0.50% vs reference (DEX $270.21, ref $268.85, reserve $1,233,648, 24h vol $544,047)"
     ],
     "traps": [],
     "staleWarnings": [
-      "MSTRx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:02.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "SPYx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:00.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "MSFTx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:01.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "GOOGLx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:00.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "AAPLx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:01.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "AMZNx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:01.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "TSLAx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:01.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "QQQx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:00.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "METAx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:01.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "NVDAx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:00.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative.",
-      "GLDx: reference is 49h old (Yahoo Finance regular-market price, 2026-12-11T21:00:00.000Z). Tokenized stock trades 24/7; the underlying market does not — treat the gap as indicative."
+      "All references are ~64.6h old (Yahoo Finance regular-market price, last US close 2026-12-11T21:00:01.000Z). Tokenized stocks trade 24/7; the underlying market does not — weekend gaps are indicative, not arbitrage."
     ],
     "note": "Every figure is sourced and timestamped in the table. Paper-trading research only, not financial advice."
   },
   "attribution": "Onchain data by CoinGecko / GeckoTerminal. Reference prices by Yahoo Finance.",
-  "snapshotNote": "Real values fetched 2026-12-13T22:01:09.940Z. Served only when live upstreams fail; UI labels it as snapshot with this timestamp."
+  "snapshotNote": "Real values fetched 2026-12-14T13:34:23.267Z. Served only when live upstreams fail; UI labels it as snapshot with this timestamp."
 }
